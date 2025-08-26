@@ -1,0 +1,30 @@
+.nav-link {
+    position: relative;
+    color: #0b132b;
+    font-size: 18px;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-link:hover {
+    transform: translateY(-3px);
+    color: #7048e8;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background: linear-gradient(90deg, #4dabf7, #845ef7, #f783ac);
+    transition: width 0.25s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: #7048e8 !important;
+}

@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: radial-gradient(1200px circle at 10% 10%, #f0f7ff, #ffffff 40%),
+              radial-gradient(1000px circle at 90% 30%, #fff0f6, #ffffff 50%),
+              linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.hero {
+  background: linear-gradient(135deg, #eef4ff, #fff0f6, #fff5db);
+  animation: gradientShift 10s ease infinite alternate;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.floating-bubble {
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(10px);
+  opacity: 0.5;
+  animation: float 8s ease-in-out infinite;
+}
+
+.bub-1 { width: 160px; height: 160px; top: 10%; left: 8%; background: radial-gradient(circle, rgba(116, 143, 252, 0.3), transparent 60%); animation-delay: 0s; }
+.bub-2 { width: 220px; height: 220px; top: 20%; right: 10%; background: radial-gradient(circle, rgba(247, 131, 172, 0.3), transparent 60%); animation-delay: 1.5s; }
+.bub-3 { width: 180px; height: 180px; bottom: 10%; left: 20%; background: radial-gradient(circle, rgba(255, 197, 61, 0.25), transparent 60%); animation-delay: 0.8s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+.cta-primary {
+  background: linear-gradient(90deg, #4dabf7, #845ef7);
+  border: none;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 20px rgba(132, 94, 247, 0.25);
+}
+.cta-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(132, 94, 247, 0.35); }
+
+.cta-outline {
+  background: transparent;
+  border: 2px solid #845ef7;
+  color: #845ef7;
+  transition: all 0.2s ease;
+}
+.cta-outline:hover { background: #845ef7; color: #fff; }
+
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: none;
+  box-shadow: 0 6px 16px rgba(16, 24, 40, 0.06);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 28px rgba(16, 24, 40, 0.12);
+}
+
+.kpi-card .card-title {
+  font-weight: 600;
+  color: #495057;
+}
+
+.kpi-card .display-6 {
+  font-weight: 700;
+  color: #212529;
+}
