@@ -1,6 +1,8 @@
 //backend
-pytho manage.py runserver
+
+python manage.py runserver
 
 
 //fronted
+
 npm start
